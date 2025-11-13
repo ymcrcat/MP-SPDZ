@@ -1,4 +1,16 @@
-# Multi-Protocol SPDZ [![Documentation Status](https://readthedocs.org/projects/mp-spdz/badge/?version=latest)](https://mp-spdz.readthedocs.io/en/latest/?badge=latest) [![Build Status](https://dev.azure.com/data61/MP-SPDZ/_apis/build/status/data61.MP-SPDZ?branchName=master)](https://dev.azure.com/data61/MP-SPDZ/_build/latest?definitionId=7&branchName=master) [![Gitter](https://badges.gitter.im/MP-SPDZ/community.svg)](https://gitter.im/MP-SPDZ/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
+# Dark Pool Matching using MP-SPDZ
+
+This is a simulation of Dark Pool Matching using the MP-SPDZ MPC framework.
+The dark pool simulaton is in `Programs/Source/dark_pool_matching.py`.
+It can be compiled and run using 
+```bash
+./Scripts/compile-run.py mascot dark_pool_matching <num_rounds> --
+```
+where `<num_rounds>` should be replaced with the number of trading rounds you want to simulate.
+
+The rest of the document is a copy of the original `README.md` contents.
+
+## Multi-Protocol SPDZ [![Documentation Status](https://readthedocs.org/projects/mp-spdz/badge/?version=latest)](https://mp-spdz.readthedocs.io/en/latest/?badge=latest) [![Build Status](https://dev.azure.com/data61/MP-SPDZ/_apis/build/status/data61.MP-SPDZ?branchName=master)](https://dev.azure.com/data61/MP-SPDZ/_build/latest?definitionId=7&branchName=master) [![Gitter](https://badges.gitter.im/MP-SPDZ/community.svg)](https://gitter.im/MP-SPDZ/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 
 This is a software to benchmark various secure multi-party computation
 (MPC) protocols in a variety of security models such as honest and
